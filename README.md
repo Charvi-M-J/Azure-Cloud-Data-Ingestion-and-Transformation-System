@@ -2,6 +2,7 @@
 
 🚀 Project Overview
 This project demonstrates an End-to-End Data Engineering solution built from scratch using Microsoft Azure services. It showcases how to ingest, process, and analyze data efficiently by leveraging Azure Data Factory for orchestration, Azure Data Lake for scalable storage, Databricks and PySpark for data transformation, and Azure Synapse Analytics for data warehousing and analytics. The pipeline implements best practices for handling big data, ensuring data quality, scalability, and real-time processing. By completing this project, one gains practical experience in designing robust, production-ready data pipelines and managing modern cloud-based data engineering workflows.
+![image alt](https://github.com/Charvi-M-J/Azure-Cloud-Data-Ingestion-and-Transformation-System/blob/49a0a2312eeb3e0fb52f6a32a090b07c47413664/Screenshot%202025-12-19%20192612.png)
 
 🛠️Technologies used:
 🔹Azure Data Factory (ADF) – Orchestrates the data pipeline

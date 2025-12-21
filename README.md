@@ -6,6 +6,7 @@ This project demonstrates an End-to-End Data Engineering solution built from scr
 Screenshots
 ![image alt](https://github.com/Charvi-M-J/Azure-Cloud-Data-Ingestion-and-Transformation-System/blob/49a0a2312eeb3e0fb52f6a32a090b07c47413664/Screenshot%202025-12-19%20192612.png)
 ![image_alt](https://github.com/Charvi-M-J/Azure-Cloud-Data-Ingestion-and-Transformation-System/blob/2baf654f45eaa32580aa0e97b1c08b478e614839/Screenshot%202025-12-19%20200945.png)
+![image_alt](https://github.com/Charvi-M-J/Azure-Cloud-Data-Ingestion-and-Transformation-System/blob/9b5e044e9e46851e7b55d7281d590504c37d29d0/Screenshot%202025-12-19%20201042.png)
 
 🛠️Technologies used:
 🔹Azure Data Factory (ADF) – Orchestrates the data pipeline
